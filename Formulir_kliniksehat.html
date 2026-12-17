@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Formulir Klinik Sehat</title>
+    <style>
+      body {
+        font-family: Arial;
+        background: #eef2f7;
+        padding: 25px;
+      }
+      form {
+        max-width: 520px;
+        margin: auto;
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+      }
+      label {
+        display: block;
+        margin-top: 13px;
+      }
+      input,
+      textarea,
+      select {
+        box-sizing: border-box;
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+      }
+      button {
+        margin-top: 18px;
+        padding: 11px 20px;
+        background: #1769aa;
+        color: white;
+        border: 0;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="index.php" method="post">
+      <h2>Formulir Pendaftaran Pasien Klinik Sehat</h2>
+      <label>Nama Pasien</label
+      ><input type="text" name="nama_pasien" required />
+      <label>Tanggal Lahir</label
+      ><input type="date" name="tanggal_lahir" required />
+      <label>Jenis Kelamin</label>
+      <select name="jenis_kelamin" required>
+        <option value="">-- Pilih Jenis Kelamin --</option>
+        <option value="Laki-laki">Laki-laki</option>
+        <option value="Perempuan">Perempuan</option>
+      </select>
+      <label>Alamat</label><textarea name="alamat" required></textarea>
+      <label>Nomor HP</label><input type="tel" name="no_hp" required />
+      <label>Keluhan</label><textarea name="keluhan" required></textarea>
+      <label>Tanggal Periksa</label
+      ><input type="date" name="tanggal_periksa" required />
+      <button type="submit">Simpan Data</button>
+      <a href="index.php">Kembali ke Beranda</a>
+    </form>
+  </body>
+</html>

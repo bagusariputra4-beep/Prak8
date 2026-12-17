@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Formulir Perpustakaan</title>
+    <style>
+      body {
+        font-family: Arial;
+        background: #eef2f7;
+        padding: 25px;
+      }
+      form {
+        max-width: 520px;
+        margin: auto;
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+      }
+      label {
+        display: block;
+        margin-top: 13px;
+      }
+      input,
+      textarea {
+        box-sizing: border-box;
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+      }
+      button {
+        margin-top: 18px;
+        padding: 11px 20px;
+        background: #1769aa;
+        color: white;
+        border: 0;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="index.php" method="post">
+      <h2>Formulir Pendaftaran Anggota Perpustakaan</h2>
+      <label>Nama Lengkap</label><input type="text" name="nama" required />
+      <label>Alamat</label><textarea name="alamat" required></textarea>
+      <label>Nomor HP</label><input type="tel" name="no_hp" required />
+      <label>Email</label><input type="email" name="email" />
+      <label>Tanggal Daftar</label
+      ><input type="date" name="tanggal_daftar" required />
+      <button type="submit">Simpan Data</button>
+      <a href="index.php">Kembali ke Beranda</a>
+    </form>
+  </body>
+</html>

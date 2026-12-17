@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Formulir Service Motor</title>
+    <style>
+      body {
+        font-family: Arial;
+        background: #eef2f7;
+        padding: 25px;
+      }
+      form {
+        max-width: 520px;
+        margin: auto;
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+      }
+      label {
+        display: block;
+        margin-top: 13px;
+      }
+      input,
+      textarea,
+      select {
+        box-sizing: border-box;
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+      }
+      button {
+        margin-top: 18px;
+        padding: 11px 20px;
+        background: #1769aa;
+        color: white;
+        border: 0;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="index.php" method="post">
+      <h2>Formulir Service Motor</h2>
+      <label>Nama Pelanggan</label
+      ><input type="text" name="nama_pelanggan" required />
+      <label>Nomor HP</label><input type="tel" name="no_hp" required />
+      <label>Merk Motor</label
+      ><input
+        type="text"
+        name="merk_motor"
+        placeholder="Contoh: Honda Beat"
+        required
+      />
+      <label>Nomor Polisi</label
+      ><input type="text" name="nomor_polisi" required />
+      <label>Jenis Service</label>
+      <select name="jenis_service" required>
+        <option value="">-- Pilih Service --</option>
+        <option>Service ringan</option>
+        <option>Ganti oli</option>
+        <option>Service lengkap</option>
+        <option>Perbaikan mesin</option>
+      </select>
+      <label>Tanggal Service</label
+      ><input type="date" name="tanggal_service" required />
+      <label>Keluhan</label><textarea name="keluhan"></textarea>
+      <button type="submit">Simpan Data</button>
+      <a href="index.php">Kembali ke Beranda</a>
+    </form>
+  </body>
+</html>
